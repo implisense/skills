@@ -1,0 +1,305 @@
+[
+  {
+    "id": "DE0UUM09ZU84",
+    "name": "Gaimly GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "München HRB 318195",
+    "zip": "81245",
+    "city": "München",
+    "federalState": "Bayern",
+    "industry": {
+      "code": "J58.21",
+      "title": "Verlegen von Computerspielen"
+    },
+    "purpose": "Konzeption, Entwicklung, Bereitstellung, Betrieb, Vertrieb und Lizenzierung von Software, Anwendungen, Onlineplattformen und Technologien, insbesondere in den Bereichen Gaming, Entertainment, künstliche Intelligenz, soziale Netzwerke, Online-Communities, interaktive Medien sowie Erstellung, Verarbeitung und Analyse digitaler Inhalte und Daten; Konzeption, Entwicklung, Produktion, Veröffentlichung, Bereitstellung, Vermarktung und der Vertrieb von Spielen, interaktiven Erlebnissen sowie digitalen, audiovisuellen und nutzergenerierten Medien- und Unterhaltungsinhalten, einschließlich Plattformen und Funktionen zur Erstellung, Veröffentlichung, Verbreitung, gemeinschaftlichen Nutzung und Weiterentwicklung solcher Inhalte; Entwicklung und Betrieb digitaler Community-, Social-Media- und Creator-Plattformen sowie Erbringung von Werbe-, Marketing-, Kommunikations-, Design- und Kreativdienstleistungen und Technologie-, Innovations- und Marketingberatung, insbesondere Markenentwicklung, Social-Media- und Creator-Kampagnen, Influencer- und Community-Marketing, Werbevermarktung, Sponsoring sowie Konzeption und Durchführung von Kooperationen und Aktivierungen zwischen Unternehmen, Marken, Content Creators und Communities; Vermarktung und Monetarisierung der vorgenannten Produkte, Plattformen, Inhalte und Dienstleistungen, insbesondere durch digitale Güter und Funktionen, Abonnements, Werbung, Sponsoring, Lizenzierung, Provisionen, Revenue-Sharing-Modelle sowie Kooperationen mit Unternehmen, Marken, Content Creators und sonstigen Partnern; Planung, Durchführung und Vermarktung von Veranstaltungen, Community- und Markenaktivierungen, Workshops und Schulungen in den vorgenannten Tätigkeitsbereichen; Erwerb, Verwaltung, Lizenzierung und Verwertung von gewerblichen Schutzrechten, Urheberrechten und sonstigen immateriellen Vermögensgegenständen im Zusammenhang mit den vorgenannten Tätigkeiten.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 3,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE17M3X4RM72",
+    "name": "Bus Direkt UG (haftungsbeschränkt)",
+    "legalForm": "UG (haftungsbeschränkt)",
+    "registrationDate": "2026-11-02",
+    "register": "Frankfurt am Main HRB 145481",
+    "zip": "65760",
+    "city": "Eschborn",
+    "federalState": "Hessen",
+    "industry": {
+      "code": "H49.31",
+      "title": "Personenbeförderung im Nahverkehr zu Lande (ohne Taxis)"
+    },
+    "purpose": "Beförderung von Personen mit Reisebussen.",
+    "capitalEur": 4000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE1YLZNL5I52",
+    "name": "Youco D-M26329 Vorrats-SE",
+    "legalForm": "SE",
+    "registrationDate": "2026-11-02",
+    "register": "Düsseldorf HRB 114967",
+    "zip": "60549",
+    "city": "Frankfurt am Main",
+    "federalState": "Hessen",
+    "industry": {
+      "code": "K64.30",
+      "title": "Treuhand- und sonstige Fonds und ähnliche Finanzinstitutionen"
+    },
+    "purpose": "Die Verwaltung des eigenen Vermögens.",
+    "capitalEur": 120000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE368GGIBS05",
+    "name": "Viola Reinigungsservice UG (haftungsbeschränkt)",
+    "legalForm": "UG (haftungsbeschränkt)",
+    "registrationDate": "2026-11-02",
+    "register": "Stuttgart HRB 808783",
+    "zip": "74076",
+    "city": "Heilbronn",
+    "federalState": "Baden-Württemberg",
+    "industry": {
+      "code": "N81.21",
+      "title": "Allgemeine Gebäudereinigung"
+    },
+    "purpose": "Die Erbringung von Gebäudereinigungsdienstleistungen aller Art, insbesondere Unterhalts-, Büro-, Treppenhaus-, Sonder- und Glasreinigung für gewerbliche und private Kunden sowie damit zusammenhängende Dienstleistungen",
+    "capitalEur": 2000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE3IP1PLQE02",
+    "name": "B-1 Holding GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Freiburg HRB 736891",
+    "zip": "79331",
+    "city": "Teningen",
+    "federalState": "Baden-Württemberg",
+    "industry": {
+      "code": "K64.20",
+      "title": "Beteiligungsgesellschaften"
+    },
+    "purpose": "Der Erwerb, das Halten und Verwalten von Beteiligungen an Unternehmen im eigenen Namen und auf eigene Rechnung, die Verwaltung eigenen Vermögens sowie die Erbringung von Geschäftsführungs-, Management- und Verwaltungsdienstleistungen gegenüber Beteiligungsunternehmen, soweit hierfür keine behördliche Erlaubnis erforderlich ist.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE3KMX4AA747",
+    "name": "ASR Sicherheitstechnik GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Kleve HRB 21596",
+    "zip": "47608",
+    "city": "Geldern",
+    "federalState": "Nordrhein-Westfalen",
+    "industry": {
+      "code": "N80.20",
+      "title": "Sicherheitsdienste mithilfe von Überwachungs- und Alarmsystemen"
+    },
+    "purpose": "Sicherheitstechnik, insbesondere Brandmeldetechnik, Einbruchmeldetechnik sowie Installation und Wartung von Sicherheitssystemen",
+    "capitalEur": 25000.0,
+    "managingDirectors": 2,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE4E9LHQLD70",
+    "name": "AMMI Bau GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Bremen HRB 43323 HB",
+    "zip": "28237",
+    "city": "Bremen",
+    "federalState": "Bremen",
+    "industry": {
+      "code": "F41.20",
+      "title": "Bau von Gebäuden"
+    },
+    "purpose": "Der Hochbau aller Art.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE52J76ERT71",
+    "name": "Nachtschicht Kiosk UG (haftungsbeschränkt)",
+    "legalForm": "UG (haftungsbeschränkt)",
+    "registrationDate": "2026-11-02",
+    "register": "Hamburg HRB 202312",
+    "zip": "20359",
+    "city": "Hamburg",
+    "federalState": "Hamburg",
+    "industry": {
+      "code": "G47.11",
+      "title": "Einzelhandel mit Waren verschiedener Art, Hauptrichtung Nahrungs- und Genussmittel, Getränke und Tabakwaren"
+    },
+    "purpose": "Der Betrieb eines Kiosks und Einzelhandelsgeschäfts sowie der Verkauf von Lebensmitteln, Snacks, Getränken, alkoholischen und alkoholfreien Getränken, Tabakwaren, E-Zigaretten, Süßwaren, Zeitungen, Zeitschriften und sonstigen Waren des täglichen Bedarfs, insbesondere zum Mitnehmen und außer Haus, sowie die Erbringung kiosktypischer Dienstleistungen.",
+    "capitalEur": 1000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE5DCWQKKC27",
+    "name": "Adumo Personal GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Neuss HRB 25713",
+    "zip": "41469",
+    "city": "Neuss",
+    "federalState": "Nordrhein-Westfalen",
+    "industry": {
+      "code": "N78.20",
+      "title": "Befristete Überlassung von Arbeitskräften"
+    },
+    "purpose": "Arbeiternehmerüberlassung, die Personaldienstleistung, die Vermittlung von Ar-beitskräften, die Lagerbewirtschaftung, Kleintransporte bis 3,5 t Gewicht sowie das Consulting im Bereich Schichtplanoptimierung.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE5GOJI80X34",
+    "name": "Comax Dach GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Neuss HRB 25712",
+    "zip": "41352",
+    "city": "Korschenbroich",
+    "federalState": "Nordrhein-Westfalen",
+    "industry": {
+      "code": "G46.72",
+      "title": "Großhandel mit Erzen, Metallen und Metallhalbzeug"
+    },
+    "purpose": "Lagerung von und Handel mit Stahl und NE-Metallerzeugnissen, die Oberflächenbehandlung sowie die dazugehörige Beratung, der Kauf von Immobilien für die Beherbergung von eigenen und fremden Mitarbeitern und der Verkauf solcher Immobilien.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE6DHMF3AP93",
+    "name": "nanoAR Technology GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Stuttgart HRB 808819",
+    "zip": "74076",
+    "city": "Heilbronn",
+    "federalState": "Baden-Württemberg",
+    "industry": {
+      "code": "M72.11",
+      "title": "Forschung und Entwicklung im Bereich Biotechnologie"
+    },
+    "purpose": "Die Entwicklung, Herstellung, Lizenzierung und der Vertrieb im Bereich von nanostruktierten antireflektierenden Oberflächen sowie damit verbundener Dienstleistungen zur Oberflächenstrukturierung, einschließlich Erbringung von technischen, kommerziellen und beratenden Dienstleistungen. Die Gesellschaft betreibt ferner Forschung und Entwicklung auf dem Gebiet der Oberflächentechnologie, Nanomaterialien und verwandter Technologien. Die Gesellschaft betreibt keine Geschäfte, die einer behördlichen Genehmigung bedürfen.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE6W3CM5HU21",
+    "name": "fotobox-eu GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Kiel HRB 29986 KI",
+    "zip": "22848",
+    "city": "Norderstedt",
+    "federalState": "Schleswig-Holstein",
+    "industry": {
+      "code": "N77.39",
+      "title": "Vermietung von sonstigen Maschinen, Geräten und beweglichen Sachen a. n. g."
+    },
+    "purpose": "Die Vermietung von Fotoausrüstungen und Zubehör, das Anbieten dazu passender Dienstleistungen und der Onlinehandel mit Konsumgütern für den Fotografie-, Party- und Hochzeitsbedarf.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE7KDUBW6M84",
+    "name": "Windpark Berleburg Ost GmbH & Co. KG",
+    "legalForm": "KG",
+    "registrationDate": "2026-11-02",
+    "register": "Siegen HRA 10185",
+    "zip": "57319",
+    "city": "Bad Berleburg",
+    "federalState": "Nordrhein-Westfalen",
+    "industry": null,
+    "purpose": null,
+    "capitalEur": null,
+    "managingDirectors": 0,
+    "hasWebsite": false
+  },
+  {
+    "id": "DE9D4KWI0C87",
+    "name": "NachDerSchule GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Kiel HRB 29985 KI",
+    "zip": "24601",
+    "city": "Wankendorf",
+    "federalState": "Schleswig-Holstein",
+    "industry": {
+      "code": "J63.12",
+      "title": "Webportale"
+    },
+    "purpose": "Betrieb einer Informationsplattform zur Berufsorientierung.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 3,
+    "hasWebsite": false
+  },
+  {
+    "id": "DEB67UZ5G387",
+    "name": "Erpwerk AI Solutions GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Oldenburg (Oldenburg) HRB 224543",
+    "zip": "26129",
+    "city": "Oldenburg",
+    "federalState": "Niedersachsen",
+    "industry": {
+      "code": "J62.01",
+      "title": "Programmierungstätigkeiten"
+    },
+    "purpose": "Entwicklung, Herstellung, Weiterentwicklung, Betrieb, Lizenzierung und Vertrieb von Softwareprodukten und IT-Lösungen, insbesondere auf dem Gebiet der künstlichen Intelligenz (KI), Automatisierung und digitalen Transformation; Entwicklung und Betrieb eigener KI-Plattformen, KI-Agenten und intelligenter Softwaresysteme; Integration künstlicher Intelligenz in bestehende Unternehmenssoftware, ERP-Systeme und Datenbankanwendungen sowie Analyse, Modernisierung, Migration und Weiterentwicklung bestehender Software- und IT-Systeme, insbesondere von Legacy-Anwendungen; IT-Beratung, Softwareentwicklung, Systemintegration, Datenanalyse, Cloud-Dienstleistungen, technische Dienstleistungen sowie Schulungen",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DEFFXAS7VF00",
+    "name": "REnergy Solutions GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Mannheim HRB 760625",
+    "zip": "76593",
+    "city": "Gernsbach",
+    "federalState": "Baden-Württemberg",
+    "industry": {
+      "code": "D35.11",
+      "title": "Elektrizitätserzeugung"
+    },
+    "purpose": "Die Erbringung von Energieberatungs-, Planungs-, Projektierungs- und Baubegleitungsleistungen im Bereich der Energie- und Gebäudetechnik, insbesondere im Zusammenhang mit Energieeffizienz, erneuerbaren Energien und energetischen Sanierungen. Weiterhin umfasst der Unternehmensgegenstand die Planung, Errichtung, den Erwerb, den Betrieb und die Verwaltung von Anlagen zur Erzeugung und Speicherung erneuerbarer Energien, insbesondere Photovoltaikanlagen, sowie die Vermarktung und Lieferung der daraus erzeugten Energie. Darüber hinaus erbringt die Gesellschaft energiewirtschaftliche Dienstleistungen, insbesondere Mess-, Abrechnungs-, Verwaltungs- und Betreiberdienstleistungen sowie Dienstleistungen im Zusammenhang mit Mieterstrom-, gemeinschaftlichen Gebäudeversorgungs- und Energy-Sharing-Modellen.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 1,
+    "hasWebsite": false
+  },
+  {
+    "id": "DEH3DV859K40",
+    "name": "MyGraIT-Cloud & IT GmbH",
+    "legalForm": "GmbH",
+    "registrationDate": "2026-11-02",
+    "register": "Bad Kreuznach HRB 25198",
+    "zip": "55487",
+    "city": "Sohren",
+    "federalState": "Rheinland-Pfalz",
+    "industry": {
+      "code": "J62.01",
+      "title": "Programmierungstätigkeiten"
+    },
+    "purpose": "Beratung, Planung, Implementierung, Migration, Administration und Betreuung von IT- und Cloud-Infrastrukturen, insbesondere Microsoft 365, Microsoft Azure, IT-Security und Automatisierung sowie damit verbundene IT-Dienstleistungen.",
+    "capitalEur": 25000.0,
+    "managingDirectors": 2,
+    "hasWebsite": false
+  }
+]

@@ -20,7 +20,7 @@ Primär **KI-affin, aber kein Terminal nötig** (claude.ai-/ChatGPT-Nutzer, nich
 
 Auf der ChatGPT-Seite liegt der Fokus auf Nutzung ohne Entwickler-Setup; ein OpenAPI-Actions-Pfad ist bewusst nicht der Standardweg (später nachrüstbar als `chatgpt/actions/`).
 
-Es gibt bewusst keinen geteilten `recipes/`-Quelllayer: Bei 3 Skills × 2 Plattformen unterscheidet sich der Prompt-Text pro Plattform leicht — Duplikat-Pflege ist einfacher als die Abstraktion.
+Es gibt bewusst keinen geteilten `recipes/`-Quelllayer: Bei 4 Skills × 2 Plattformen unterscheidet sich der Prompt-Text pro Plattform leicht — Duplikat-Pflege ist einfacher als die Abstraktion.
 
 ## Verzeichnisstruktur
 
@@ -36,27 +36,30 @@ Es gibt bewusst keinen geteilten `recipes/`-Quelllayer: Bei 3 Skills × 2 Plattf
 │   └── projects/             ← claude.ai Project Instructions (copy-paste)
 │       ├── company-researcher.md
 │       ├── portfolio-analyst.md
-│       └── lead-qualifier.md
+│       ├── lead-qualifier.md
+│       └── new-company-scout.md
 │
 ├── chatgpt/
 │   ├── README.md             ← 2 Wege: Free-Chat vs Custom GPT (Plus)
 │   └── custom-gpt/           ← Instructions-Text je Skill
 │       ├── company-researcher.md
 │       ├── portfolio-analyst.md
-│       └── lead-qualifier.md
+│       ├── lead-qualifier.md
+│       └── new-company-scout.md
 │
 ├── plugin/                   ← Live-Skills (MCP) + ChatGPT-Plugin-Paket
 │   ├── .codex-plugin/plugin.json ← Manifest fürs ChatGPT-Plugin-Verzeichnis
 │   ├── .mcp.json             ← https://mcp.implisense.com/
 │   ├── assets/               ← logo.png (256×256), composer-icon.svg
-│   └── skills/<name>/SKILL.md ← company-researcher, portfolio-analyst, lead-qualifier, contact-finder
+│   └── skills/<name>/SKILL.md ← company-researcher, portfolio-analyst, lead-qualifier, new-company-scout, contact-finder
 │
 ├── scripts/
 │   └── check-company-count.mjs  ← pinnt die Firmenzahl (2,3 Mio.) im ganzen Repo
 │
 └── sample-data/              ← shared, beide Plattformen laden hoch
     ├── companies.json        ← ~30 kuratierte deutsche Firmen (echte, öffentliche Daten)
-    └── portfolio-beispiel.json
+    ├── portfolio-beispiel.json
+    └── neugruendungen-beispiel.json ← 17 Neueintragungen eines Tages (ohne Personennamen und Straßen)
 ```
 
 ## Konventionen
@@ -67,12 +70,12 @@ Es gibt bewusst keinen geteilten `recipes/`-Quelllayer: Bei 3 Skills × 2 Plattf
 - **Live-Skills (`plugin/skills/<name>/SKILL.md`)** sind die eine Quelle für Claude Code (`claude/install.sh`) und das ChatGPT-Plugin. Sie setzen den MCP-Server voraus und haben keinen Demo-Modus — wer ohne Key ausprobieren will, nimmt die Copy-paste-Skills. Sie stützen sich nur auf Felder, die die Tools wirklich liefern, und enthalten keine Produktwerbung (die Verzeichnis-Prüfung lehnt das ab). Englisch, Antwort in der Sprache des Nutzers. Das Verzeichnisformat `<name>/SKILL.md` ist Pflicht — Claude Code lädt keine flachen `.md`-Dateien aus `~/.claude/skills/`.
 - **Skill-Inhalte über Plattformen synchron halten:** Workflow/Scope/Einschränkungen je Skill sind in `claude/projects/` und `chatgpt/custom-gpt/` inhaltlich identisch — nur das Daten-Upload-Wording (Project vs. Knowledge/Chat) und die CTA-Schlusszeile unterscheiden sich. Änderung an einem Skill → in beiden Dateien nachziehen.
 - **Firmenzahl:** Genau eine Zahl, überall — **2,3 Mio. / 2.3M** deutsche Unternehmen (Registertypen HRA, HRB, GnR, PR, aktiv; Vereine zählen nicht). Definiert im Wiki unter `knowledge-base/produkte/firmendatenbank.md`. `node scripts/check-company-count.mjs` erzwingt sie: keine retirierte Zahl (2,5 / 2,9) darf im Repo überleben, und die vier Einstiegsseiten müssen sie nennen. Dieselbe Prüfung liegt in `website` und `implisense-app` — ändert sich die Zahl, wandern `COUNT` und `RETIRED` in allen drei Skripten im selben Commit mit.
-- **Skills:** `company-researcher` → `portfolio-analyst` → `lead-qualifier` (alle Wege) und `contact-finder` (nur live — die Beispieldaten enthalten keine Kontakte).
+- **Skills:** `company-researcher` → `portfolio-analyst` → `lead-qualifier` → `new-company-scout` (alle Wege) und `contact-finder` (nur live — die Beispieldaten enthalten keine Kontakte).
 - **Scope:** Die Skills demonstrieren, was mit den Daten möglich ist. Sie sind bewusst keine vollständigen Produktions-Systeme (kein umfassender Scoring-Algorithmus, kein automatisiertes Monitoring) — dafür gibt es die Implisense-Produkte und -Services.
 
 ## MCP-Referenz
 
-Implisense MCP-Server: `https://mcp.implisense.com/` (FastMCP). Anmeldung per OAuth — der Nutzer gibt seinen API-Key auf der Implisense-Seite „API-Zugang verbinden“ ein; alternativ Bearer-Header. Semantische Tools (nicht 1:1 REST): `company_profile`, `search_companies`, `similar_companies`, `recent_changes`, `person_network`, `portfolio_risk`, `find_contacts` + `get_contact_results` (Echtzeit-Kontaktsuche, 3 Implicents, asynchron), `account_status`, `ping`.
+Implisense MCP-Server: `https://mcp.implisense.com/` (FastMCP). Anmeldung per OAuth — der Nutzer gibt seinen API-Key auf der Implisense-Seite „API-Zugang verbinden“ ein; alternativ Bearer-Header. Semantische Tools (nicht 1:1 REST): `company_profile`, `search_companies`, `similar_companies`, `recent_changes`, `new_registrations` (Neueintragungen seit einem Datum, 1 Implicent je Aufruf; Karten nur mit id, name, zip, city, changedAt, changeType, Details über `company_profile`), `person_network`, `portfolio_risk`, `find_contacts` + `get_contact_results` (Echtzeit-Kontaktsuche, 3 Implicents, asynchron), `account_status`, `ping`.
 
 - Setup: siehe [`claude/SETUP_MCP.md`](claude/SETUP_MCP.md)
 - API-Referenz: [api.implisense.com/v2/docs](https://api.implisense.com/v2/docs)

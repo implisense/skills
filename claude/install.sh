@@ -20,6 +20,7 @@ SKILLS=(
   "portfolio-analyst"
   "lead-qualifier"
   "contact-finder"
+  "new-company-scout"
 )
 
 # Verzeichnis dieses Skripts (lokaler Checkout: <repo>/claude/)

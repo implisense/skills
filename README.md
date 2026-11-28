@@ -30,6 +30,7 @@ Beide Wege nutzen dieselben Beispieldaten in [`sample-data/`](sample-data/) und 
 | `company-researcher` | Strukturiertes Firmenprofil: Stammdaten, Geschäftsmodell, Finanzkennzahlen, Einordnung |
 | `portfolio-analyst` | Mehrere Firmen analysieren und nach Risiko/Gesundheit clustern |
 | `lead-qualifier` | Liste potenzieller Kunden nach Relevanzkriterien bewerten |
+| `new-company-scout` | Neueintragungen im Handelsregister als Gesprächsanlass: operative Neugründungen erkennen, Anlass und erste Frage je Firma |
 | `contact-finder` | Ansprechpartner für eine Funktion (Vertrieb, Einkauf, IT, …) mit Quellen — nur mit Live-Daten |
 
 Jeder Skill existiert für beide Assistenten — siehe das jeweilige Unterverzeichnis. Die Live-Fassungen für den MCP-Server liegen in [`plugin/skills/`](plugin/skills/).
