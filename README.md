@@ -45,4 +45,4 @@ Implisense ist ein Daten- und Analytik-Unternehmen, gegründet von Wissenschaftl
 
 ## Lizenz & Daten
 
-Die Beispieldaten in [`sample-data/`](sample-data/) enthalten ausschließlich öffentlich bekannte, real existierende Unternehmen mit unkritischen Eckdaten aus Handelsregister-Pflichtveröffentlichungen.
+Die Beispieldaten in [`sample-data/`](sample-data/) enthalten ausschließlich öffentlich bekannte, real existierende Unternehmen mit unkritischen Eckdaten aus Handelsregister-Pflichtveröffentlichungen. `neugruendungen-beispiel.json` enthält kleine, neu eingetragene Firmen aus öffentlichen Registerbekanntmachungen, ohne Personennamen und ohne Straßenanschrift.
