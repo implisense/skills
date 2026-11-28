@@ -13,7 +13,7 @@ Turn fresh commercial register entries into a short list of newly founded operat
 2. **Fetch new registrations** with `new_registrations` (1 Implicent per call):
    - `since` (required): ISO date, e.g. `2026-11-01`.
    - `location`: same syntax as `search_companies`, e.g. `state:DE-NW`, `zip:41` (postcode prefix) or `city:<geonameId>`.
-   - `industry`: WZ codes or prefixes, comma-separated, e.g. `F,N80,N81.2`.
+   - `industry`: WZ codes or prefixes, comma-separated.
    - `size`, `lang` as needed; `limit` up to 100, `offset` up to 1000 for paging.
    - Results are sorted by registration date ascending (oldest first). `meta.total` counts all matches, so compare it with what you have fetched before saying you saw everything; read `meta.message` for hints from the server.
    - Each card only has `id`, `name`, `zip`, `city`, `changedAt` (the registration date) and `changeType`. There is no legal form filter: read the legal form from the name (e.K., UG, GmbH, GmbH & Co. KG, AG).
