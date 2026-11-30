@@ -52,7 +52,7 @@ Zeig mir das Profil der SIM Automation GmbH in Heiligenstadt.
 curl -fsSL https://raw.githubusercontent.com/implisense/skills/main/claude/install.sh | bash
 ```
 
-Das legt vier Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../plugin/skills/`](../plugin/skills/)):
+Das legt fünf Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../plugin/skills/`](../plugin/skills/)):
 
 | Skill | Was er tut |
 |---|---|
@@ -60,6 +60,7 @@ Das legt vier Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../p
 | `portfolio-analyst` | Risiko-Check einer Firmenliste (Insolvenz, Liquidation, Verluste) |
 | `lead-qualifier` | Zielfirmen zu einem Kundenprofil finden und priorisieren, inkl. Lookalikes |
 | `contact-finder` | Ansprechpartner für eine Funktion (Vertrieb, Einkauf, IT, …) mit Quellen |
+| `new-company-scout` | Neueintragungen nach Region und Branche, operative Neugründungen mit Gesprächsanlass |
 
 Beispiele:
 
@@ -68,6 +69,7 @@ Analysiere die SIM Automation GmbH in Heiligenstadt.
 Prüfe diese Lieferanten auf Risiken: SIM Automation, URT Utz Ratio Technik, DFS Montageautomation.
 Finde mittelständische Maschinenbauer in Thüringen, die zu folgendem Profil passen: ...
 Wer ist für den Einkauf bei der SIM Automation GmbH zuständig?
+Welche Baufirmen und Sicherheitsdienste wurden seit Anfang November in NRW neu eingetragen?
 ```
 
 ## Verfügbare MCP-Tools
@@ -78,6 +80,7 @@ Wer ist für den Einkauf bei der SIM Automation GmbH zuständig?
 | `search_companies` | Firmensuche nach Name, Stichwort, Branche, Größe, Region, Alter |
 | `similar_companies` | Ähnliche Firmen zu einer oder mehreren Vorlagen (Lookalikes, Wettbewerber) |
 | `recent_changes` | Registeränderungen und Bekanntmachungen seit einem Datum |
+| `new_registrations` | Neueintragungen im Handelsregister seit einem Datum, nach Region, Branche und Größe (1 Implicent je Aufruf) |
 | `person_network` | Alle Firmen, in denen eine Person eine Rolle hat |
 | `portfolio_risk` | Risiko-Flags für bis zu 100 Firmen auf einmal |
 | `find_contacts` | Echtzeit-Recherche von Ansprechpartnern für bestimmte Funktionen, mit Quellen |

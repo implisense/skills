@@ -30,6 +30,7 @@ Du arbeitest mit Beispieldaten zu ~30 bekannten deutschen Unternehmen (SAP, BMW,
 | [`company-researcher.md`](projects/company-researcher.md) | Strukturiertes Firmenprofil: Stammdaten, Geschäftsmodell, Finanzkennzahlen, Einordnung |
 | [`portfolio-analyst.md`](projects/portfolio-analyst.md) | Mehrere Firmen analysieren und nach Risiko/Gesundheit clustern |
 | [`lead-qualifier.md`](projects/lead-qualifier.md) | Liste potenzieller Kunden nach Relevanzkriterien bewerten |
+| [`new-company-scout.md`](projects/new-company-scout.md) | Neugründungen als Gesprächsanlass einordnen (benötigt [`neugruendungen-beispiel.json`](../sample-data/neugruendungen-beispiel.json) statt `companies.json`) |
 
 ---
 
@@ -53,6 +54,7 @@ Das legt die Skills unter `~/.claude/skills/<name>/SKILL.md` an; Claude Code nut
 | `company-researcher` | Wie oben, mit Live-Daten: Management, Mehrjahres-Finanzen, Registeränderungen |
 | `portfolio-analyst` | Risiko-Check einer Firmenliste über `portfolio_risk` |
 | `lead-qualifier` | Zielfirmen zu einem Kundenprofil über `search_companies` und `similar_companies` |
+| `new-company-scout` | Neueintragungen nach Region und Branche über `new_registrations`, mit Gesprächsanlass je operativer Neugründung |
 | `contact-finder` | Ansprechpartner für eine Funktion (Vertrieb, Einkauf, IT, …) über die Echtzeit-Kontaktsuche, mit Quellen |
 
 Ohne API-Key? Dann nimm die Copy-paste-Skills oben mit den Beispieldaten.

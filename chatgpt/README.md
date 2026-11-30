@@ -15,7 +15,7 @@ Kein Setup, ~2 Minuten:
 1. Öffne den Skill, den du ausprobieren willst, z. B. [`custom-gpt/company-researcher.md`](custom-gpt/company-researcher.md)
 2. Kopiere den gesamten Inhalt (GitHub: "Copy raw file"-Button)
 3. Starte einen neuen Chat auf [chatgpt.com](https://chatgpt.com) und füge den Text als erste Nachricht ein
-4. Hänge im selben Chat die Datei [`../sample-data/companies.json`](../sample-data/companies.json) an (Büroklammer-Symbol) — beim `portfolio-analyst` zusätzlich [`../sample-data/portfolio-beispiel.json`](../sample-data/portfolio-beispiel.json)
+4. Hänge im selben Chat die Datei [`../sample-data/companies.json`](../sample-data/companies.json) an (Büroklammer-Symbol) — beim `portfolio-analyst` zusätzlich [`../sample-data/portfolio-beispiel.json`](../sample-data/portfolio-beispiel.json), beim `new-company-scout` stattdessen [`../sample-data/neugruendungen-beispiel.json`](../sample-data/neugruendungen-beispiel.json)
 5. Frag los: *"Analysiere die Siemens AG"* oder *"Was weißt du über CHECK24?"*
 
 ---
@@ -26,7 +26,7 @@ Einmal einrichten, dann dauerhaft als eigenes GPT nutzbar und teilbar:
 
 1. Gehe zu [chatgpt.com](https://chatgpt.com) → **GPTs** → **Create** → Reiter **Configure**
 2. Kopiere den Inhalt des gewünschten Skills (z. B. [`custom-gpt/company-researcher.md`](custom-gpt/company-researcher.md)) in das Feld **Instructions**
-3. Lade unter **Knowledge** die Datei [`../sample-data/companies.json`](../sample-data/companies.json) hoch (beim `portfolio-analyst` zusätzlich [`../sample-data/portfolio-beispiel.json`](../sample-data/portfolio-beispiel.json))
+3. Lade unter **Knowledge** die Datei [`../sample-data/companies.json`](../sample-data/companies.json) hoch (beim `portfolio-analyst` zusätzlich [`../sample-data/portfolio-beispiel.json`](../sample-data/portfolio-beispiel.json), beim `new-company-scout` stattdessen [`../sample-data/neugruendungen-beispiel.json`](../sample-data/neugruendungen-beispiel.json))
 4. Gib dem GPT einen Namen (z. B. "Implisense Company Researcher"), speichern
 5. Frag los — das GPT greift automatisch auf die hinterlegten Daten zu
 
@@ -41,6 +41,7 @@ Du arbeitest mit Beispieldaten zu ~30 bekannten deutschen Unternehmen (SAP, BMW,
 | [`company-researcher.md`](custom-gpt/company-researcher.md) | Strukturiertes Firmenprofil: Stammdaten, Geschäftsmodell, Finanzkennzahlen, Einordnung |
 | [`portfolio-analyst.md`](custom-gpt/portfolio-analyst.md) | Mehrere Firmen analysieren und nach Risiko/Gesundheit clustern (benötigt beide Beispieldateien) |
 | [`lead-qualifier.md`](custom-gpt/lead-qualifier.md) | Liste potenzieller Kunden nach Relevanzkriterien bewerten |
+| [`new-company-scout.md`](custom-gpt/new-company-scout.md) | Neugründungen als Gesprächsanlass einordnen (benötigt [`neugruendungen-beispiel.json`](../sample-data/neugruendungen-beispiel.json) statt `companies.json`) |
 
 ---
 
