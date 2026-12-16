@@ -1,0 +1,28 @@
+{
+  "name": "implisense",
+  "displayName": "Implisense",
+  "version": "1.0.4",
+  "description": "Structured data on every company in the German commercial register: profiles, management, financials, register changes, risk flags and business contacts with sources.",
+  "author": {
+    "name": "Implisense GmbH",
+    "email": "info@implisense.com",
+    "url": "https://implisense.com"
+  },
+  "homepage": "https://implisense.com/en/products/ai-assistants",
+  "repository": "https://github.com/implisense/skills",
+  "documentationUrl": "https://implisense.com/en/products/ai-assistants",
+  "supportUrl": "https://implisense.com/en/contact",
+  "privacyPolicyUrl": "https://app.implisense.com/en/privacy",
+  "termsOfServiceUrl": "https://app.implisense.com/en/terms",
+  "license": "MIT",
+  "keywords": [
+    "germany",
+    "company-data",
+    "commercial-register",
+    "handelsregister",
+    "financials",
+    "lead-qualification",
+    "due-diligence",
+    "b2b"
+  ]
+}
