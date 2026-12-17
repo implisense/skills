@@ -52,7 +52,7 @@ Zeig mir das Profil der SIM Automation GmbH in Heiligenstadt.
 curl -fsSL https://raw.githubusercontent.com/implisense/skills/main/claude/install.sh | bash
 ```
 
-Das legt fünf Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../plugin/skills/`](../plugin/skills/)):
+Das legt sechs Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../plugin/skills/`](../plugin/skills/)):
 
 | Skill | Was er tut |
 |---|---|
@@ -61,6 +61,7 @@ Das legt fünf Skills unter `~/.claude/skills/<name>/SKILL.md` an (Quelle: [`../
 | `lead-qualifier` | Zielfirmen zu einem Kundenprofil finden und priorisieren, inkl. Lookalikes |
 | `contact-finder` | Ansprechpartner für eine Funktion (Vertrieb, Einkauf, IT, …) mit Quellen |
 | `new-company-scout` | Neueintragungen nach Region und Branche, operative Neugründungen mit Gesprächsanlass |
+| `succession-scout` | Mittelständler mit Geschäftsführung ab 60 und Familienhinweis als Übernahmekandidaten |
 
 Beispiele:
 
