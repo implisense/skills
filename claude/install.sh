@@ -21,6 +21,7 @@ SKILLS=(
   "lead-qualifier"
   "contact-finder"
   "new-company-scout"
+  "succession-scout"
 )
 
 # Verzeichnis dieses Skripts (lokaler Checkout: <repo>/claude/)

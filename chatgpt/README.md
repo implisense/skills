@@ -41,6 +41,7 @@ Du arbeitest mit Beispieldaten zu ~30 bekannten deutschen Unternehmen (SAP, BMW,
 | [`company-researcher.md`](custom-gpt/company-researcher.md) | Strukturiertes Firmenprofil: Stammdaten, Geschäftsmodell, Finanzkennzahlen, Einordnung |
 | [`portfolio-analyst.md`](custom-gpt/portfolio-analyst.md) | Mehrere Firmen analysieren und nach Risiko/Gesundheit clustern (benötigt beide Beispieldateien) |
 | [`lead-qualifier.md`](custom-gpt/lead-qualifier.md) | Liste potenzieller Kunden nach Relevanzkriterien bewerten |
+| [`succession-scout.md`](custom-gpt/succession-scout.md) | Übernahmekandidaten mit offener Nachfolge vorauswählen (mit den Beispieldaten nur nach Größe, Alter und Finanzen) |
 | [`new-company-scout.md`](custom-gpt/new-company-scout.md) | Neugründungen als Gesprächsanlass einordnen (benötigt [`neugruendungen-beispiel.json`](../sample-data/neugruendungen-beispiel.json) statt `companies.json`) |
 
 ---
