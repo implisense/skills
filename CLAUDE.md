@@ -49,7 +49,9 @@ Es gibt bewusst keinen geteilten `recipes/`-Quelllayer: Bei 5 Skills × 2 Plattf
 │       ├── new-company-scout.md
 │       └── succession-scout.md
 │
-├── plugin/                   ← Live-Skills (MCP) + ChatGPT-Plugin-Paket
+├── plugin/                   ← Live-Skills (MCP) + Plugin-Paket für Claude und ChatGPT
+│   ├── .claude-plugin/plugin.json ← Manifest fürs Claude-Verzeichnis
+│   ├── README.md             ← Listing-Beschreibung im Claude-Verzeichnis, inkl. Datenquellen/Rechtsgrundlage/Opt-out
 │   ├── .codex-plugin/plugin.json ← Manifest fürs ChatGPT-Plugin-Verzeichnis
 │   ├── .mcp.json             ← https://mcp.implisense.com/
 │   ├── assets/               ← logo.png (256×256), composer-icon.svg
@@ -89,4 +91,4 @@ Verbesserungen an Skills, Beispieldaten oder Doku sind willkommen — gern per P
 
 ## Plugin (`plugin/`)
 
-Paket für das ChatGPT-Plugin-Verzeichnis (eingereicht über platform.openai.com/plugins als ZIP). Dieselben Skills installiert `claude/install.sh` für Claude Code; ein Claude-Plugin (`.claude-plugin/plugin.json` neben dem Codex-Manifest) kann später auf denselben Ordner zeigen. Das ZIP wird aus dem Inhalt von `plugin/` gebaut (Manifest im ZIP-Root, nicht in einem Unterordner): `cd plugin && zip -r ../implisense-plugin.zip . -x '.DS_Store'`. Das ZIP ist gitignored.
+Paket für das ChatGPT-Plugin-Verzeichnis (eingereicht über platform.openai.com/plugins als ZIP). Dieselben Skills installiert `claude/install.sh` für Claude Code; das Claude-Plugin (`.claude-plugin/plugin.json` neben dem Codex-Manifest) zeigt auf denselben Ordner. Prüfen mit `claude plugin validate plugin --profile directory`. Der Abschnitt „Personal data“ in `plugin/README.md` ist Auflage des Claude-Verzeichnisses (Datenquellen, Rechtsgrundlage, Opt-out) und muss zur Datenschutzerklärung der Platform passen. Das ZIP wird aus dem Inhalt von `plugin/` gebaut (Manifest im ZIP-Root, nicht in einem Unterordner): `cd plugin && zip -r ../implisense-plugin.zip . -x '.DS_Store' '.claude-plugin/*' README.md`. Das ZIP ist gitignored.
