@@ -12,7 +12,7 @@ Turn a list of German companies into a risk overview with a short assessment per
 1. Collect the companies from the user: names, Implisense IDs or a pasted list. If the list is empty, ask for it.
 2. Call `portfolio_risk` with the list (up to 100 entries per call; split larger lists into batches).
 3. Entries with `match: null` could not be resolved or were ambiguous. List them separately and ask the user for a city, website or register number — never guess which company was meant.
-4. If the user wants more depth on a single company, call `company_profile` with `include=financials` for it.
+4. If the user wants more depth on a single company, call `company_profile` with its `company_id` and `include=financials`.
 
 ## Grouping
 

@@ -1,6 +1,6 @@
 ---
 name: succession-scout
-description: Finds established German mid-sized companies where a succession may be coming up, by pre-selecting on revenue, size, company age and balance sheet figures, then reading the age band of the management and hints of family ownership from the Implisense profile and shareholder tools. Use when M&A advisers, investors, family offices or buyers look for acquisition targets or succession candidates.
+description: Finds established German mid-sized companies where a succession may be coming up, by pre-selecting on revenue, size, company age, balance sheet figures and the age band of the management, then reading the age band of the management and hints of family ownership from the Implisense profile and shareholder tools. Use when M&A advisers, investors, family offices or buyers look for acquisition targets or succession candidates.
 ---
 
 # Succession Scout
@@ -14,9 +14,11 @@ Build a shortlist of established mid-sized companies in which at least one membe
    - `industry`, `location` (e.g. `state:DE-BW`), `size`, `min_revenue`, `max_revenue`, `min_age`.
    - Optional: `min_employees`, `max_employees`, `min_equity_ratio` (a fraction, `0.3` for 30 %), `growth` (`GROWING`, `STABLE`, `SHRINKING`), `sort=REVENUE`.
    - Revenue, employees and equity ratio come from the newest individual company statement, at most four years old, never from a group statement. Companies without the figure drop out; `include_estimates=true` lets revenue and employee bounds use flagged model estimates.
-   - There is no financial standing filter in this tool. Use `min_equity_ratio` and `growth` instead and say so.
+   - `management_age="60_69,70_PLUS"` keeps companies in which at least one natural person in the management is 60 or older. Use it only together with the criteria above, never as the only filter. Companies without a known date of birth never match, so say that the list is not complete. In a GmbH & Co. KG the management usually sits in the general partner GmbH; search without this filter if the user wants those too.
+   - Optional: `owner_managed=true` keeps sole proprietors (e.K.) and OHG/KG with a natural person as general partner. A GmbH, AG or GmbH & Co. KG never matches, so do not use it for a GmbH search.
+   - Optional: `financial_standing` (`SOLID`, `UNREMARKABLE`, `STRAINED`, `NOT_RATED`), a comparison with peers, not a credit rating.
    - `offset` + `limit` reach 1,000 at most. If there are more matches, split by state or a finer WZ code instead of paging further.
-3. **Read the management** with `company_profile` for each candidate, called with `name` and `city` from the search card and `include="people"` (2 Implicents; the default include adds financials and costs more). Check that the returned `id` matches the search card; if not, skip the company. Each profile costs Implicents, so tell the user how many candidates there are and confirm before profiling many of them. Free plans may spend only a limited amount per few minutes over MCP; work in small batches.
+3. **Read the management** with `company_profile` for each candidate, called with `company_id` from the search card and `include="people"` (2 Implicents; the default include adds financials and costs more). Each profile costs Implicents, so tell the user how many candidates there are and confirm before profiling many of them. Free plans may spend only a limited amount per few minutes over MCP; work in small batches.
 4. **Classify each profiled company**:
    - Management: people whose `roles` include `MANAGING_DIRECTOR`, `DIRECTOR`, `BOARD_MEMBER`, `BOARD_CHAIR`, `GENERAL_PARTNER` or `MANAGEMENT_BODY_MEMBER`.
    - **Succession signal**: at least one of them has `age` `60-69`, `70-79`, `80-89` or `90+`. `age` is a decade derived from the registered date of birth; it is null when unknown or when the person objected. Report unknown as unknown.
@@ -25,7 +27,7 @@ Build a shortlist of established mid-sized companies in which at least one membe
 5. **Go deeper on the shortlist** only when the user asks:
    - `company_profile` with `include="financials"` for several years of statements and the financial standing with its reason.
    - `recent_changes` for register announcements since a date. A new Prokura or managing director with the family surname can mean the succession is already settled.
-   - `shareholder_list` (25 Implicents, GmbH and UG only, runs as a job; fetch with `get_document_results`, free): shareholders with their share. Only this shows whether individuals hold the shares. Ask before starting it, because of the price.
+   - `shareholder_list` (10 Implicents, GmbH and UG only, runs as a job; fetch with `get_document_results`, free): shareholders with their share. Only this shows who holds the shares. If the question is only whether individuals hold them, use `summary=true` (5 Implicents: holders above 25 % without names, natural person yes/no); `shareholder_full_list` adds the names within one hour for another 5. Ask before starting either, because of the price.
    - Group membership is not available through these tools. Point to `GET /v2/companies/{id}/group` in the API (companies with an LEI only).
 
 ## Output

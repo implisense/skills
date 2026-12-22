@@ -77,8 +77,8 @@ Welche Baufirmen und Sicherheitsdienste wurden seit Anfang November in NRW neu e
 
 | Tool | Wofür |
 |---|---|
-| `company_profile` | Firmenprofil (Stammdaten, Management, Finanzen, Bekanntmachungen) — per Name, Website, USt-ID, LEI oder Registernummer |
-| `search_companies` | Firmensuche nach Name, Stichwort, Branche, Größe, Region, Alter |
+| `company_profile` | Firmenprofil (Stammdaten, Management, Finanzen, Bekanntmachungen) — per Implisense-ID, Name, Website, USt-ID, LEI oder Registernummer |
+| `search_companies` | Firmensuche nach Name, Stichwort, Branche, Größe, Region, Alter, Kennzahlen, Altersband der Geschäftsführung |
 | `similar_companies` | Ähnliche Firmen zu einer oder mehreren Vorlagen (Lookalikes, Wettbewerber) |
 | `recent_changes` | Registeränderungen und Bekanntmachungen seit einem Datum |
 | `new_registrations` | Neueintragungen im Handelsregister seit einem Datum, nach Region, Branche und Größe (1 Implicent je Aufruf) |
@@ -86,6 +86,14 @@ Welche Baufirmen und Sicherheitsdienste wurden seit Anfang November in NRW neu e
 | `portfolio_risk` | Risiko-Flags für bis zu 100 Firmen auf einmal |
 | `find_contacts` | Echtzeit-Recherche von Ansprechpartnern für bestimmte Funktionen, mit Quellen |
 | `get_contact_results` | Ergebnis einer laufenden Kontaktsuche abholen |
+| `find_website` | Offizielle Website einer Firma finden und gegen das Impressum prüfen, auch ohne Registereintrag (3 Implicents) |
+| `shareholder_list` | Gesellschafterliste einer GmbH oder UG (10 Implicents, Kurzformat ohne Namen 5) |
+| `shareholder_full_list` | Volle Liste zu einem Kurzformat nachkaufen (5 Implicents) |
+| `register_extract` | Aktueller Handelsregisterauszug als PDF (10 Implicents) |
+| `annual_report` | Letzter veröffentlichter Jahresabschluss als PDF (10 Implicents) |
+| `get_document_results` | Ergebnis eines Dokument-Abrufs abholen |
+| `dossier_create` | Dossier für bis zu 500 Firmen anlegen (Plus und Enterprise) |
+| `get_dossier_results` | Ergebnis eines Dossiers abholen |
 | `account_status` | Guthaben und Tarif |
 | `ping` | Verbindungstest |
 
