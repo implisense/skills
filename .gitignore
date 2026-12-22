@@ -1,5 +1,5 @@
 # Private, lokale Arbeitsdateien (nicht im öffentlichen Repo)
 CLAUDE.local.md
 
-# Gebautes Plugin-Paket (aus plugin/)
-implisense-plugin.zip
+# Gebaute Plugin-Pakete (aus plugin/), je Version eine Datei
+dist/
