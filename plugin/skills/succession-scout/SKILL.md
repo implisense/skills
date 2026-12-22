@@ -27,7 +27,7 @@ Build a shortlist of established mid-sized companies in which at least one membe
 5. **Go deeper on the shortlist** only when the user asks:
    - `company_profile` with `include="financials"` for several years of statements and the financial standing with its reason.
    - `recent_changes` for register announcements since a date. A new Prokura or managing director with the family surname can mean the succession is already settled.
-   - `shareholder_list` (25 Implicents, GmbH and UG only, runs as a job; fetch with `get_document_results`, free): shareholders with their share. Only this shows who holds the shares. If the question is only whether individuals hold them, use `summary=true` (10 Implicents: holders above 25 % without names, natural person yes/no); `shareholder_full_list` adds the names within one hour for another 15. Ask before starting either, because of the price.
+   - `shareholder_list` (10 Implicents, GmbH and UG only, runs as a job; fetch with `get_document_results`, free): shareholders with their share. Only this shows who holds the shares. If the question is only whether individuals hold them, use `summary=true` (5 Implicents: holders above 25 % without names, natural person yes/no); `shareholder_full_list` adds the names within one hour for another 5. Ask before starting either, because of the price.
    - Group membership is not available through these tools. Point to `GET /v2/companies/{id}/group` in the API (companies with an LEI only).
 
 ## Output

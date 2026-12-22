@@ -87,9 +87,9 @@ Welche Baufirmen und Sicherheitsdienste wurden seit Anfang November in NRW neu e
 | `find_contacts` | Echtzeit-Recherche von Ansprechpartnern für bestimmte Funktionen, mit Quellen |
 | `get_contact_results` | Ergebnis einer laufenden Kontaktsuche abholen |
 | `find_website` | Offizielle Website einer Firma finden und gegen das Impressum prüfen, auch ohne Registereintrag (3 Implicents) |
-| `shareholder_list` | Gesellschafterliste einer GmbH oder UG (25 Implicents, Kurzformat ohne Namen 10) |
-| `shareholder_full_list` | Volle Liste zu einem Kurzformat nachkaufen (15 Implicents) |
-| `register_extract` | Aktueller Handelsregisterauszug als PDF (30 Implicents) |
+| `shareholder_list` | Gesellschafterliste einer GmbH oder UG (10 Implicents, Kurzformat ohne Namen 5) |
+| `shareholder_full_list` | Volle Liste zu einem Kurzformat nachkaufen (5 Implicents) |
+| `register_extract` | Aktueller Handelsregisterauszug als PDF (10 Implicents) |
 | `annual_report` | Letzter veröffentlichter Jahresabschluss als PDF (10 Implicents) |
 | `get_document_results` | Ergebnis eines Dokument-Abrufs abholen |
 | `dossier_create` | Dossier für bis zu 500 Firmen anlegen (Plus und Enterprise) |
