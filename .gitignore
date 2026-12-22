@@ -3,3 +3,6 @@ CLAUDE.local.md
 
 # Gebaute Plugin-Pakete (aus plugin/), je Version eine Datei
 dist/
+
+# macOS
+.DS_Store
