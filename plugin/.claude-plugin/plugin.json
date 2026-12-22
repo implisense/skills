@@ -1,7 +1,7 @@
 {
   "name": "implisense",
   "displayName": "Implisense",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Structured data on every company in the German commercial register: profiles, management, financials, register changes, risk flags and business contacts with sources.",
   "author": {
     "name": "Implisense GmbH",

@@ -14,7 +14,7 @@ Turn an ideal customer profile (ICP) into a prioritised list of German companies
    - From criteria: translate the ICP into `search_companies` filters — `industry` (WZ 2008 codes or prefixes), `size` (MICRO, SMALL, MEDIUM, LARGE), `location` (e.g. `state:DE-BY`), `min_age`/`max_age`, plus `query` for keywords. Start with the default limit of 20 and page with `offset` only if needed.
    - From example customers: resolve them with `company_profile`, then call `similar_companies` with their IDs as `seed_ids` to find lookalikes.
    - From a list the user brings: resolve each company with `company_profile`.
-3. **Check the best candidates** with `company_profile` (`include=financials`) where the ICP has financial criteria.
+3. **Check the best candidates** with `company_profile` (`company_id` from the search card, `include=financials`) where the ICP has financial criteria.
 4. **Contacts** only if the user asks: follow the `contact-finder` skill for the companies they pick. Each search costs 3 Implicents and takes about a minute, so confirm before running it for more than one company.
 
 ## Output

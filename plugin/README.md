@@ -5,7 +5,7 @@ Implisense gives Claude structured data on every company in the German commercia
 ## What is included
 
 - **Connector:** the Implisense MCP server at `https://mcp.implisense.com/`. Claude sends it only the input of the tool it calls, such as a company name or search filters.
-- **Skills:** `company-researcher`, `portfolio-analyst`, `lead-qualifier`, `contact-finder` and `new-company-scout`.
+- **Skills:** `company-researcher`, `portfolio-analyst`, `lead-qualifier`, `contact-finder`, `new-company-scout` and `succession-scout`.
 
 You need an Implisense account and an API key from [app.implisense.com](https://app.implisense.com). Tool calls are charged to the balance of that account.
 
