@@ -1,7 +1,7 @@
 {
   "name": "implisense",
   "version": "1.0.5",
-  "description": "Structured data on 2.3 million active German companies — commercial register, financials, management, register announcements and risk flags — plus guided workflows for company research, portfolio risk checks, lead qualification and contact research.",
+  "description": "Structured data on every company in the German commercial register — profiles, financials, management, register announcements and risk flags — plus guided workflows for company research, portfolio risk checks, lead qualification, contact research, new registrations and succession candidates.",
   "author": {
     "name": "Implisense GmbH",
     "email": "info@implisense.com",
@@ -24,8 +24,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Implisense",
-    "shortDescription": "Data on 2.3M German companies",
-    "longDescription": "Implisense gives ChatGPT structured, up-to-date data on every active German company — about 2.3 million firms from the commercial, cooperative and partnership registers.\n\nAsk in plain language and ChatGPT looks up the facts instead of guessing: company profiles with legal form, register number, address, industry codes, management, multi-year financials and contact data; searches by industry, region, size or legal form; lookalikes of your best customers; register changes since a given date; every company a person is involved in; risk flags such as insolvency or liquidation across a list of companies; and decision makers for given roles, with sources.\n\nSix built-in workflows turn the data into work products: a structured company profile, a portfolio risk overview, a qualified lead list against your ideal customer profile, contact research for a given function, a selection of newly registered companies, and a shortlist of companies where a succession may be coming up.\n\nAll data comes from Implisense's own database, built from public sources such as the German commercial register and the Bundesanzeiger. To connect, you need an Implisense account and an API key from app.implisense.com.",
+    "shortDescription": "German company register data",
+    "longDescription": "Implisense gives ChatGPT structured, up-to-date data on every company in the German commercial register. It covers every company currently registered in the commercial, cooperative and partnership registers; deleted companies and registered associations are not included.\n\nAsk in plain language and ChatGPT looks up the facts instead of guessing: company profiles with legal form, register number, address, industry codes, management, multi-year financials and contact data; searches by industry, region, size or legal form; lookalikes of your best customers; register changes since a given date; every company a person is involved in; risk flags such as insolvency or liquidation across a list of companies; register documents such as shareholder lists, register extracts and annual reports; and decision makers for given roles, with sources.\n\nSix built-in workflows turn the data into work products: a structured company profile, a portfolio risk overview, a qualified lead list against your ideal customer profile, contact research for a given function, a selection of newly registered companies, and a shortlist of companies where a succession may be coming up.\n\nCompany data comes from Implisense's own database, built from public sources such as the German commercial register and the Bundesanzeiger. The contact search researches publicly accessible web pages and names the source for every person. To connect, you need an Implisense account and an API key from app.implisense.com.",
     "developerName": "Implisense GmbH",
     "category": "Data & Analytics",
     "capabilities": [
